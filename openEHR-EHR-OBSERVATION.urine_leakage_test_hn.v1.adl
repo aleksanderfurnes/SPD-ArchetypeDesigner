@@ -1,0 +1,513 @@
+archetype (adl_version=1.4; uid=1bf06afc-a6f6-4103-bcc7-ba127f392384)
+	openEHR-EHR-OBSERVATION.urine_leakage_test_hn.v1
+
+concept
+	[at0000]
+
+language
+	original_language = <[ISO_639-1::en]>
+	translations = <
+		["nb"] = <
+			language = <[ISO_639-1::nb]>
+			author = <
+				["name"] = <"">
+				["organisation"] = <"">
+				["email"] = <"">
+			>
+		>
+	>
+
+description
+	original_author = <
+		["date"] = <"2026-10-22">
+		["name"] = <"Silje Ljosland Bakke">
+		["organisation"] = <"Helse Vest IKT">
+		["email"] = <"silje.ljosland.bakke@helse-vest-ikt.no">
+	>
+	lifecycle_state = <"in_development">
+	details = <
+		["nb"] = <
+			language = <[ISO_639-1::nb]>
+			purpose = <"For å registrere kvantifisering av urinlekkasje over et definert tidsrom og potensielt under et definert aktivitets- eller provokasjonsregime.">
+			keywords = <"bleieveietest, inkontinens, urininkontinens, kontinens, lekkasje", ...>
+			use = <"Brukes for å registrere resultatet av en standardisert urinlekkasjetest, som oftest en bleieveietest der absorberende produkter veies før og etter en definert periode, og vektøkningen registreres som lekkasjemengden.
+
+Denne arketypen er ment for å registrere urinlekkasjer i flere ulike situasjoner, for eksempel:
+•	En pasientrapportert bleieveietest som utføres over en definert periode, for eksempel 24 eller 48 timer, der det brukes flere inkontinensprodukter i løpet av perioden.
+•	Registrering av informasjon om kun ett inkontinensprodukt som del av en lengre lekkasjetest.
+•	En måling av urinlekkasje med stresstest, hvor pasienten har en bestemt mengde urin i blæren, og må så gjennomføre et provokasjonsregime. 
+
+Der det gjennomføres en test med flere inkontinensprodukter, kan hvert produkt registreres i det repeterende clusteret 'Inkontinensprodukt', mens testens totalverdi registreres i 'Lekkasjemengde'.">
+			misuse = <"Brukes ikke for å registrere væsketap som del av en væskebalansekalulasjon. Bruk OBSERVATION.fluid_output (Væsketap) for dette formålet.
+
+Brukes ikke for å registrere symptomer og plager i forbindelse med urinlekkasje. Bruk en passende arketype for dette formålet.
+
+Brukes ikke for å registrere resturin. Bruk OBSERVATION.bladder_volume til dette formålet.">
+		>
+		["en"] = <
+			language = <[ISO_639-1::en]>
+			purpose = <"To record the quantification of urine leakage over a defined period of time and possibly under a specified activity or provocation load.">
+			keywords = <"pad test, pad weighing, diaper weighing, incontinence, continence, leakage", ...>
+			use = <"Use to record the result of a standardised urine leakage test, such as a pad test in which absorbent products are weighed before and after a defined wear period, and the increase in mass is recorded as the leakage quantity.
+
+This archetype is intended to capture urine leakage in a variety of different scenarios, for example:
+•	A patient-reported pad-weighing test carried out over a specified time interval, for example a 24- or 48-hour period, where multiple pads are used during the interval.
+•	Recording information about a single pad as part of a longer pad-weighing test.
+•	A short pad test where the patient has a specified amount of urine in their bladder, and is then subjected to a provocation regimen.
+
+Where a multi-pad test is performed, each product may be recorded in the repeating 'Pad' cluster, with the test total recorded in 'Leakage quantity'.">
+			misuse = <"Not to be used to record fluid loss as part of a fluid balance calculation. Use OBSERVATION.fluid_output for that purpose.
+
+Not to be used to record symptoms or burden associated with urinary incontinence. Use an appropriate archetype for this purpose.
+
+Not to be used to record residual urine. Use OBSERVATION.bladder_volume for that purpose.">
+		>
+	>
+	other_details = <
+		["licence"] = <"This work is licensed under the Creative Commons Attribution-ShareAlike 4.0 International License. To view a copy of this license, visit http://creativecommons.org/licenses/by-sa/4.0/.">
+		["custodian_organisation"] = <"">
+		["references"] = <"Fluid output, Published archetype [Internet]. openEHR Foundation, openEHR Clinical Knowledge Manager [cited: 2026-08-14]. Available from: https://ckm.openehr.org/ckm/archetypes/1013.1.1683
+
+Krhut J, Zachoval R, Smith PP, Rosier PF, Valanský L, Martan A, Zvara P. Pad weight testing in the evaluation of urinary incontinence. Neurourol Urodyn. 2014 Jun;33(5):507-10. doi: 10.1002/nau.22436. Epub 2013 Jun 24. PMID: 23797972.">
+		["MD5-CAM-1.0.1"] = <"788fb0fc62c79e7168c0436513a51449">
+		["build_uid"] = <"577c3995-5a48-355b-a940-a3793f8af49d">
+	>
+
+definition
+	OBSERVATION[at0000] matches {    -- urine_leakage_test_hn
+		data matches {
+			HISTORY[at0001] matches {    -- Event Series
+				events cardinality matches {1..*; unordered} matches {
+					INTERVAL_EVENT[at0002] occurrences matches {0..1} matches {    -- Test period total
+						data matches {
+							ITEM_TREE[at0003] matches {    -- Tree
+								items cardinality matches {1..*; unordered} matches {
+									ELEMENT[at0004] occurrences matches {0..1} matches {    -- Leakage quantity
+										value matches {
+											C_DV_QUANTITY <
+												
+												list = <
+													["1"] = <
+														units = <"g">
+														magnitude = <|>=0.0|>
+													>
+													["2"] = <
+														units = <"ml">
+													>
+												>
+											>
+										}
+									}
+									ELEMENT[at0005] occurrences matches {0..1} matches {    -- Number of leakage episodes
+										value matches {
+											DV_COUNT matches {
+												magnitude matches {|>=0|}
+											}
+										}
+									}
+									ELEMENT[at0006] occurrences matches {0..1} matches {    -- Number of products used
+										value matches {
+											DV_COUNT matches {
+												magnitude matches {|>=0|}
+											}
+										}
+									}
+									CLUSTER[at0008] occurrences matches {0..*} matches {    -- Pad
+										items cardinality matches {1..*; unordered} matches {
+											ELEMENT[at0009] occurrences matches {0..1} matches {    -- Applied
+												value matches {
+													DV_DATE_TIME matches {*}
+												}
+											}
+											ELEMENT[at0010] occurrences matches {0..1} matches {    -- Removed
+												value matches {
+													DV_DATE_TIME matches {*}
+												}
+											}
+											ELEMENT[at0011] occurrences matches {0..1} matches {    -- Dry weight
+												value matches {
+													C_DV_QUANTITY <
+														property = <[openehr::124]>
+														list = <
+															["1"] = <
+																units = <"g">
+																magnitude = <|>=0.0|>
+															>
+														>
+													>
+												}
+											}
+											ELEMENT[at0012] occurrences matches {0..1} matches {    -- Wet weight
+												value matches {
+													C_DV_QUANTITY <
+														property = <[openehr::124]>
+														list = <
+															["1"] = <
+																units = <"g">
+																magnitude = <|>=0.0|>
+															>
+														>
+													>
+												}
+											}
+											ELEMENT[at0013] occurrences matches {0..1} matches {    -- Difference
+												value matches {
+													C_DV_QUANTITY <
+														property = <[openehr::124]>
+														list = <
+															["1"] = <
+																units = <"g">
+																magnitude = <|>=0.0|>
+															>
+														>
+													>
+												}
+											}
+											allow_archetype CLUSTER[at0028] occurrences matches {0..1} matches {    -- Pad details
+												include
+													archetype_id/value matches {/openEHR-EHR-CLUSTER\.device(-[a-zA-Z0-9_]+)*\.v1/}
+											}
+											ELEMENT[at0032] occurrences matches {0..1} matches {    -- Comment
+												value matches {
+													DV_TEXT matches {*}
+												}
+											}
+										}
+									}
+									ELEMENT[at0031] occurrences matches {0..1} matches {    -- Mean
+										value matches {
+											C_DV_QUANTITY <
+												
+												list = <
+													["1"] = <
+														units = <"ml">
+														magnitude = <|>=0.0|>
+													>
+													["2"] = <
+														units = <"g">
+													>
+												>
+											>
+										}
+									}
+									ELEMENT[at0016] occurrences matches {0..1} matches {    -- Comment
+										value matches {
+											DV_TEXT matches {*}
+										}
+									}
+								}
+							}
+						}
+						math_function matches {
+							DV_CODED_TEXT matches {
+								defining_code matches {
+									[openehr::148]
+								}
+							}
+						}
+					}
+					INTERVAL_EVENT[at0027] occurrences matches {0..1} matches {    -- Any interval event
+						data matches {
+							use_node ITEM_TREE /data[at0001]/events[at0002]/data[at0003]
+						}
+					}
+				}
+			}
+		}
+		protocol matches {
+			ITEM_TREE[at0020] matches {    -- Tree
+				items cardinality matches {0..*; unordered} matches {
+					ELEMENT[at0021] occurrences matches {0..1} matches {    -- Method
+						value matches {
+							DV_TEXT matches {*}
+						}
+					}
+					ELEMENT[at0023] occurrences matches {0..1} matches {    -- Bladder filling regimen
+						value matches {
+							DV_TEXT matches {*}
+						}
+					}
+					ELEMENT[at0024] occurrences matches {0..1} matches {    -- Provocation regimen
+						value matches {
+							DV_TEXT matches {*}
+						}
+					}
+					ELEMENT[at0029] occurrences matches {0..1} matches {    -- Conversion formula
+						value matches {
+							DV_TEXT matches {*}
+						}
+					}
+					ELEMENT[at0030] occurrences matches {0..1} matches {    -- Standard pad weight
+						value matches {
+							C_DV_QUANTITY <
+								property = <[openehr::124]>
+								list = <
+									["1"] = <
+										units = <"g">
+									>
+								>
+							>
+						}
+					}
+					allow_archetype CLUSTER[at0025] occurrences matches {0..1} matches {    -- Weighing device
+						include
+							archetype_id/value matches {/openEHR-EHR-CLUSTER\.device(-[a-zA-Z0-9_]+)*\.v1/}
+						exclude
+							archetype_id/value matches {/.*/}
+					}
+					allow_archetype CLUSTER[at0026] occurrences matches {0..*} matches {    -- Extension
+						include
+							archetype_id/value matches {/.*/}
+					}
+				}
+			}
+		}
+	}
+
+ontology
+	term_definitions = <
+		["en"] = <
+			items = <
+				["at0000"] = <
+					text = <"urine_leakage_test_hn">
+					description = <"Quantification of urine leakage over a defined period of time and possibly under a specified activity or provocation load.">
+				>
+				["at0001"] = <
+					text = <"Event Series">
+					description = <"@ internal @">
+				>
+				["at0002"] = <
+					text = <"Test period total">
+					description = <"The period of time over which urine leakage was measured.">
+					comment = <"For example: a 48-hour test period.">
+				>
+				["at0003"] = <
+					text = <"Tree">
+					description = <"@ internal @">
+				>
+				["at0004"] = <
+					text = <"Leakage quantity">
+					description = <"The total quantity of urine leaked during the test period.">
+					comment = <"For a multi-pad test this is the sum of the individual 'Difference' values. If only a single pad was used during the test, the result should still be recorded here.">
+				>
+				["at0005"] = <
+					text = <"Number of leakage episodes">
+					description = <"The number of discrete leakage episodes registered during the test period.">
+				>
+				["at0006"] = <
+					text = <"Number of products used">
+					description = <"The number of absorbent products used during the test period.">
+				>
+				["at0008"] = <
+					text = <"Pad">
+					description = <"Details of a single absorbent product used during the test. 
+
+">
+					comment = <"Repeat this cluster for each product used. During a short test like a one-hour pad-weighing test, or when recording the weight of a single pad as part of a longer leakage test, only use one instance of this cluster.">
+				>
+				["at0009"] = <
+					text = <"Applied">
+					description = <"The point in time at which the product was applied to the patient.">
+				>
+				["at0010"] = <
+					text = <"Removed">
+					description = <"The point in time at which the product was removed from the patient.">
+				>
+				["at0011"] = <
+					text = <"Dry weight">
+					description = <"The mass of the product when it was applied.">
+					comment = <"If the pad has a standardised weight, then this weight can be entered in the Standard pad weight field under protocol, and be reused to avoid repeating the same input.">
+				>
+				["at0012"] = <
+					text = <"Wet weight">
+					description = <"The mass of the product after it was removed.">
+				>
+				["at0013"] = <
+					text = <"Difference">
+					description = <"The increase in mass of the product over the wear period.">
+					comment = <"Normally calculated as 'Wet weight' minus 'Dry weight'.">
+				>
+				["at0016"] = <
+					text = <"Comment">
+					description = <"Additional narrative about the test not captured in other fields.">
+					comment = <"For example: deviations from the prescribed method.">
+				>
+				["at0020"] = <
+					text = <"Tree">
+					description = <"@ internal @">
+				>
+				["at0021"] = <
+					text = <"Method">
+					description = <"Method used for the test.">
+					comment = <"For example: ICS 1-hour pad test; 24-hour pad test; 48-hour pad test. Coding with a terminology or a local value set is preferred, where possible.">
+				>
+				["at0023"] = <
+					text = <"Bladder filling regimen">
+					description = <"The bladder preparation prescribed before the test.">
+					comment = <"For example: 500 ml oral fluid intake 15 minutes before the test; or a defined bladder volume confirmed by ultrasound.">
+				>
+				["at0024"] = <
+					text = <"Provocation regimen">
+					description = <"The activity or provocation prescribed during the test.">
+					comment = <"For example: a defined sequence of standardised exercises; normal everyday activity; coughing; jumping.">
+				>
+				["at0025"] = <
+					text = <"Weighing device">
+					description = <"Details of the device used to weigh the absorbent products.">
+					comment = <"For example: a calibrated scale.">
+				>
+				["at0026"] = <
+					text = <"Extension">
+					description = <"Additional information required to extend the model with local content or to align with other reference models or formalisms.">
+					comment = <"For example: local information requirements; or additional metadata to align with FHIR.">
+				>
+				["at0027"] = <
+					text = <"Any interval event">
+					description = <"Default, unspecified interval event which may be explicitly defined in a template or at run-time.">
+				>
+				["at0028"] = <
+					text = <"Pad details">
+					description = <"Details about the pad that was used to absorb the leaked urine.">
+				>
+				["at0029"] = <
+					text = <"Conversion formula">
+					description = <"If the leakage was converted from grams to millilitres, what formula was used for the conversion.">
+				>
+				["at0030"] = <
+					text = <"Standard pad weight">
+					description = <"If the pad is of a standardised weight, it may be entered once instead and apply for all measurements.">
+				>
+				["at0031"] = <
+					text = <"Mean">
+					description = <"The mean leakage quantity.">
+					comment = <"Normally calculated as 'Leakage quantity' divided by 'Number of leakage episodes'.">
+				>
+				["at0032"] = <
+					text = <"Comment">
+					description = <"Additional narrative about the pad not captured in other fields.">
+					comment = <"For example: pad not weighed immediatly after it was changed, pad changed with no leakage.">
+				>
+			>
+		>
+		["nb"] = <
+			items = <
+				["at0000"] = <
+					text = <"urine_leakage_test_hn">
+					description = <"Kvantifisering av urinlekkasje over et definert tidsrom og potensielt under et definert aktivitets- eller provokasjonsregime.">
+				>
+				["at0001"] = <
+					text = <"Hendelsesserie">
+					description = <"@ internal @">
+				>
+				["at0002"] = <
+					text = <"Testperiode total">
+					description = <"Tidsrommet urinlekkasjen ble målt over.">
+					comment = <"For eksempel: en 48-timers testperiode.">
+				>
+				["at0003"] = <
+					text = <"Tre">
+					description = <"@ internal @">
+				>
+				["at0004"] = <
+					text = <"Lekkasjemengde">
+					description = <"Den totale mengden av urin som har lekket i løpet av testperioden.">
+					comment = <"Ved en test med flere produkter er dette summen av de enkelte verdiene for 'Differanse'. Dersom det bare ble brukt et inkontinensprodukt under testen, så bør resultatet fremdeles registreres her.">
+				>
+				["at0005"] = <
+					text = <"Antall lekkasjeepisoder">
+					description = <"Antall atskilte lekkasjeepisoder registrerte i løpet av testperioden.">
+				>
+				["at0006"] = <
+					text = <"Antall produkter brukt">
+					description = <"Antall absorberende produkter som ble brukt i løpet av testperioden.">
+				>
+				["at0008"] = <
+					text = <"Inkontinensprodukt">
+					description = <"Detaljer om et enkelt absorberende produkt som ble brukt under testen.">
+					comment = <"Gjenta dette clusteret for hvert produkt som ble brukt. Ved en kort test, for eksempel en én-times stress test, eller når man registrerer vekten av kun ett produkt som del av en lengre lekkasjestest, bruk kun én instans av dette clusteret.">
+				>
+				["at0009"] = <
+					text = <"Tatt på">
+					description = <"Tidspunktet da produktet ble tatt på pasienten.">
+				>
+				["at0010"] = <
+					text = <"Tatt av">
+					description = <"Tidspunktet da produktet ble tatt av pasienten.">
+				>
+				["at0011"] = <
+					text = <"Tørrvekt">
+					description = <"Massen av produktet før det ble tatt på.">
+					comment = <"Dersom inkontinesproduktet er av en standardisert vekt, så kan denne vekten legges inn i Standard inkontinensproduktvekt under protokoll, og gjenbrukes slik at det ikke må legges inn gjentatte ganger.">
+				>
+				["at0012"] = <
+					text = <"Våtvekt">
+					description = <"Massen av produktet etter det ble tatt av.">
+				>
+				["at0013"] = <
+					text = <"Differanse">
+					description = <"Endringen i massen av produktet over brukstiden.">
+					comment = <"Beregnes normalt som 'Våtvekt' minus 'Tørrvekt'.">
+				>
+				["at0016"] = <
+					text = <"Kommentar">
+					description = <"Ytterligere fritekst om testen som ikke er registrert i andre felt.">
+					comment = <"For eksempel avvik fra den foreskrevne protokollen.">
+				>
+				["at0020"] = <
+					text = <"Tre">
+					description = <"@ internal @">
+				>
+				["at0021"] = <
+					text = <"Metode">
+					description = <"Metode som ble benyttet for testen.">
+					comment = <"For eksempel ICS 1-times pad-test, 24-timers pad-test eller 48-timers pad-test. Koding med en terminologi eller et lokalt verdisett er ønskelig, der det er mulig.">
+				>
+				["at0023"] = <
+					text = <"Regime for blærefylling">
+					description = <"Blæreforberedelsen som er foreskrevet før testen.">
+					comment = <"For eksempel inntak av 500 ml drikke 15 minutter før testen, eller et definert blærevolum bekreftet med ultralyd.">
+				>
+				["at0024"] = <
+					text = <"Provokasjonsregime">
+					description = <"Aktiviteten eller provokasjonen som er foreskrevet under testen.">
+					comment = <"For eksempel en definert sekvens av standardiserte øvelser; normal daglig aktivitet; hosting; hopping.">
+				>
+				["at0025"] = <
+					text = <"Veieutstyr">
+					description = <"Detaljer om utstyret som ble brukt til å veie de absorberende produktene.">
+					comment = <"For eksempel en kalibrert vekt.">
+				>
+				["at0026"] = <
+					text = <"Tilleggsinformasjon">
+					description = <"Ytterligere informasjon som trengs for å kunne registrere lokalt definert innhold eller for å tilpasse til andre referansemodeller eller formalismer.">
+					comment = <"For eksempel: lokale informasjonsbehov eller ytterligere metadata for å kunne tilpasse til tilsvarende konsepter i FHIR.">
+				>
+				["at0027"] = <
+					text = <"Uspesifisert intervallhendelse">
+					description = <"Standard, uspesifisert tidsintervall som kan defineres mer eksplisitt i en templat eller i en applikasjon.">
+				>
+				["at0028"] = <
+					text = <"Inkontinesproduktdetaljer">
+					description = <"Detaljer om inkontinesproduktet som ble brukt for å absorbere urinlekkasjen.">
+				>
+				["at0029"] = <
+					text = <"Konverteringsformel">
+					description = <"Dersom lekkasjen konverteres fra gram til milliliter, hvilken formel som ble brukt.">
+				>
+				["at0030"] = <
+					text = <"Standard inkontinensproduktvekt">
+					description = <"Dersom inkontinesproduktet er av en standardisert vekt, så kan det legges inn én gang og gjelde for alle målingene.">
+				>
+				["at0031"] = <
+					text = <"Gjennomsnitt">
+					description = <"Den gjennomsnittlige lekkasjemengden.">
+					comment = <"Beregnes normalt som 'Lekkasjemengde' delt på 'Antall lekkasjeepisoder'.">
+				>
+				["at0032"] = <
+					text = <"Kommentar">
+					description = <"Ytterligere fritekst om inkontinensproduktet som ikke er registrert i andre felt.">
+					comment = <"For eksempel: inkontinensproduktet ble ikke veid umiddelbart etter det ble byttet, inkontinensprodukt byttet uten lekkasje.">
+				>
+			>
+		>
+	>
