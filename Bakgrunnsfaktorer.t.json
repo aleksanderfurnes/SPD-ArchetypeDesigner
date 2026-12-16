@@ -19,9 +19,9 @@
       "original_namespace" : "org.openehr",
       "original_publisher" : "openEHR Foundation",
       "custodian_namespace" : "org.openehr",
-      "MD5-CAM-1.0.1" : "8f9c25aa5cf02f02400dacb33f90dd62",
+      "MD5-CAM-1.0.1" : "0bc70232c41b61b6b9877db48c5c4ddb",
       "PARENT:MD5-CAM-1.0.1" : "9FC6BA2D63BE451F034CE25153F4E298",
-      "sem_ver" : "1.0.0",
+      "sem_ver" : "2.0.0",
       "build_uid" : ""
     },
     "details" : {
@@ -566,7 +566,7 @@
                                   "terminologyId" : {
                                     "value" : "local"
                                   },
-                                  "constraint" : [ "ac0.51" ],
+                                  "constraint" : [ "ac0.57" ],
                                   "selectedTerminologies" : [ ]
                                 } ]
                               } ],
@@ -661,7 +661,7 @@
                                   "terminologyId" : {
                                     "value" : "local"
                                   },
-                                  "constraint" : [ "ac0.53" ],
+                                  "constraint" : [ "ac0.59" ],
                                   "selectedTerminologies" : [ ]
                                 } ]
                               } ],
@@ -759,7 +759,7 @@
                                   "terminologyId" : {
                                     "value" : "local"
                                   },
-                                  "constraint" : [ "ac0.55" ],
+                                  "constraint" : [ "ac0.61" ],
                                   "selectedTerminologies" : [ ]
                                 } ]
                               } ],
@@ -873,8 +873,8 @@
                                     }
                                   }, {
                                     "terminologyId" : "SNOMED-CT",
-                                    "code" : "261665006",
-                                    "value" : "Ukjent"
+                                    "code" : "64957009",
+                                    "value" : "Usikker"
                                   } ]
                                 } ]
                               } ],
@@ -943,22 +943,22 @@
             "text" : "Specific procedure (4)",
             "description" : "Details about a specific procedure or grouping of procedures relevant for the screening purpose."
           },
-          "ac0.51" : {
+          "ac0.57" : {
             "@type" : "ARCHETYPE_TERM",
             "text" : "(Synthesized)",
-            "code" : "ac0.51",
+            "code" : "ac0.57",
             "description" : ""
           },
-          "ac0.53" : {
+          "ac0.59" : {
             "@type" : "ARCHETYPE_TERM",
             "text" : "(Synthesized)",
-            "code" : "ac0.53",
+            "code" : "ac0.59",
             "description" : ""
           },
-          "ac0.55" : {
+          "ac0.61" : {
             "@type" : "ARCHETYPE_TERM",
             "text" : "(Synthesized)",
-            "code" : "ac0.55",
+            "code" : "ac0.61",
             "description" : ""
           }
         },
@@ -1049,22 +1049,22 @@
             "description" : "Tidsangivelse for prosedyren.",
             "comment" : "Dataelementet \"Tidsangivelse\" er med hensikt løst modellert for å støtte ulike måter å angi tidsangivelser for prosedyrer i et spørreskjema. Den konkrete semantikken defineres i templatet. For eksempel: Prosedyrens faktiske dato og/eller klokkeslett, start- og slutttid for prosedyren, et tidsintervall for når prosedyren ble gjort, varigheten av prosedyren, individets alder på tidspunktet for prosedyren, eller hvor lenge det siden den ble gjort. Kan være en deldato, for eksempel bare år, ved å bruke datatypen DV_DATE_TIME."
           },
-          "ac0.51" : {
+          "ac0.57" : {
             "@type" : "ARCHETYPE_TERM",
             "text" : "*(Synthesized) (en)",
-            "code" : "ac0.51",
+            "code" : "ac0.57",
             "description" : ""
           },
-          "ac0.53" : {
+          "ac0.59" : {
             "@type" : "ARCHETYPE_TERM",
             "text" : "*(Synthesized) (en)",
-            "code" : "ac0.53",
+            "code" : "ac0.59",
             "description" : ""
           },
-          "ac0.55" : {
+          "ac0.61" : {
             "@type" : "ARCHETYPE_TERM",
             "text" : "*(Synthesized) (en)",
-            "code" : "ac0.55",
+            "code" : "ac0.61",
             "description" : ""
           }
         },
@@ -1093,22 +1093,22 @@
             "text" : "Spezifische Prozedur (4)",
             "description" : "Details zu einer bestimmten Prozedur oder zu einer bestimmten Gruppe von Prozeduren, die für das Screening relevant sind."
           },
-          "ac0.51" : {
+          "ac0.57" : {
             "@type" : "ARCHETYPE_TERM",
             "text" : "*(Synthesized) (en)",
-            "code" : "ac0.51",
+            "code" : "ac0.57",
             "description" : ""
           },
-          "ac0.53" : {
+          "ac0.59" : {
             "@type" : "ARCHETYPE_TERM",
             "text" : "*(Synthesized) (en)",
-            "code" : "ac0.53",
+            "code" : "ac0.59",
             "description" : ""
           },
-          "ac0.55" : {
+          "ac0.61" : {
             "@type" : "ARCHETYPE_TERM",
             "text" : "*(Synthesized) (en)",
-            "code" : "ac0.55",
+            "code" : "ac0.61",
             "description" : ""
           }
         },
@@ -1137,22 +1137,22 @@
             "text" : "Procedura specifica (4)",
             "description" : "*Details about a specific procedure or grouping of procedures relevant for the screening purpose. (en)"
           },
-          "ac0.51" : {
+          "ac0.57" : {
             "@type" : "ARCHETYPE_TERM",
             "text" : "*(Synthesized) (en)",
-            "code" : "ac0.51",
+            "code" : "ac0.57",
             "description" : ""
           },
-          "ac0.53" : {
+          "ac0.59" : {
             "@type" : "ARCHETYPE_TERM",
             "text" : "*(Synthesized) (en)",
-            "code" : "ac0.53",
+            "code" : "ac0.59",
             "description" : ""
           },
-          "ac0.55" : {
+          "ac0.61" : {
             "@type" : "ARCHETYPE_TERM",
             "text" : "*(Synthesized) (en)",
-            "code" : "ac0.55",
+            "code" : "ac0.61",
             "description" : ""
           }
         },
@@ -1181,22 +1181,22 @@
             "text" : "Procédure spécifique (4)",
             "description" : "Détails d'une procédure spécifique ou d'un groupe de procédures en rapport avec l'objectif de la sélection."
           },
-          "ac0.51" : {
+          "ac0.57" : {
             "@type" : "ARCHETYPE_TERM",
             "text" : "*(Synthesized) (en)",
-            "code" : "ac0.51",
+            "code" : "ac0.57",
             "description" : ""
           },
-          "ac0.53" : {
+          "ac0.59" : {
             "@type" : "ARCHETYPE_TERM",
             "text" : "*(Synthesized) (en)",
-            "code" : "ac0.53",
+            "code" : "ac0.59",
             "description" : ""
           },
-          "ac0.55" : {
+          "ac0.61" : {
             "@type" : "ARCHETYPE_TERM",
             "text" : "*(Synthesized) (en)",
-            "code" : "ac0.55",
+            "code" : "ac0.61",
             "description" : ""
           }
         }
@@ -1458,6 +1458,36 @@
           "@type" : "VALUE_SET",
           "id" : "ac0.55",
           "members" : [ "at0023", "at0024", "at0039" ]
+        },
+        "ac0.56" : {
+          "@type" : "VALUE_SET",
+          "id" : "ac0.56",
+          "members" : [ "at0023", "at0024" ]
+        },
+        "ac0.57" : {
+          "@type" : "VALUE_SET",
+          "id" : "ac0.57",
+          "members" : [ "at0023", "at0024", "at0043" ]
+        },
+        "ac0.58" : {
+          "@type" : "VALUE_SET",
+          "id" : "ac0.58",
+          "members" : [ "at0023", "at0024" ]
+        },
+        "ac0.59" : {
+          "@type" : "VALUE_SET",
+          "id" : "ac0.59",
+          "members" : [ "at0023", "at0024", "at0043" ]
+        },
+        "ac0.60" : {
+          "@type" : "VALUE_SET",
+          "id" : "ac0.60",
+          "members" : [ "at0023", "at0024" ]
+        },
+        "ac0.61" : {
+          "@type" : "VALUE_SET",
+          "id" : "ac0.61",
+          "members" : [ "at0023", "at0024", "at0043" ]
         }
       }
     },
@@ -4456,8 +4486,8 @@
                                     }
                                   }, {
                                     "terminologyId" : "SNOMED-CT",
-                                    "code" : "261665006",
-                                    "value" : "Ukjent"
+                                    "code" : "64957009",
+                                    "value" : "Usikker"
                                   } ]
                                 } ]
                               } ],
@@ -5255,7 +5285,7 @@
                               "terminologyId" : {
                                 "value" : "local"
                               },
-                              "constraint" : [ "ac0.16" ],
+                              "constraint" : [ "ac0.18" ],
                               "selectedTerminologies" : [ ]
                             } ]
                           } ],
@@ -5301,10 +5331,10 @@
             "description" : "Series of questions and associated answers used to screen for issues, problems or diagnoses.",
             "comment" : "The answers may be self-reported."
           },
-          "ac0.16" : {
+          "ac0.18" : {
             "@type" : "ARCHETYPE_TERM",
             "text" : "(Synthesized)",
-            "code" : "ac0.16",
+            "code" : "ac0.18",
             "description" : ""
           }
         },
@@ -5329,10 +5359,10 @@
             "text" : "Merknad om tidligere kreft",
             "description" : "Fritekstbeskrivelse om bekymringer, plager, problemer eller diagnoser som er innenfor kartleggingsformålet."
           },
-          "ac0.16" : {
+          "ac0.18" : {
             "@type" : "ARCHETYPE_TERM",
             "text" : "*(Synthesized) (en)",
-            "code" : "ac0.16",
+            "code" : "ac0.18",
             "description" : ""
           }
         },
@@ -5344,10 +5374,10 @@
             "description" : "Eine Reihe von Fragen und zugehörigen Antworten, die zum Screening auf Vorhandensein von Beschwerden, Problemen oder Diagnosen verwendet werden.",
             "comment" : "Die Antworten können selbst berichtet werden."
           },
-          "ac0.16" : {
+          "ac0.18" : {
             "@type" : "ARCHETYPE_TERM",
             "text" : "*(Synthesized) (en)",
-            "code" : "ac0.16",
+            "code" : "ac0.18",
             "description" : ""
           }
         },
@@ -5359,10 +5389,10 @@
             "description" : "*Series of questions and associated answers used to screen for issues, problems or diagnoses. (en)",
             "comment" : "*The answers may be self-reported.(en)"
           },
-          "ac0.16" : {
+          "ac0.18" : {
             "@type" : "ARCHETYPE_TERM",
             "text" : "*(Synthesized) (en)",
-            "code" : "ac0.16",
+            "code" : "ac0.18",
             "description" : ""
           }
         },
@@ -5374,10 +5404,10 @@
             "description" : "Sèrie de preguntes i respostes relacionades, utilitzades per a detectar qüestions, problemes o diagnòstics.",
             "comment" : "Les respostes poden ser autodiagnosticades."
           },
-          "ac0.16" : {
+          "ac0.18" : {
             "@type" : "ARCHETYPE_TERM",
             "text" : "*(Synthesized) (en)",
-            "code" : "ac0.16",
+            "code" : "ac0.18",
             "description" : ""
           }
         },
@@ -5389,10 +5419,10 @@
             "description" : "Série de questions et de réponses associées utilisées pour dépister des questions, des problèmes ou des diagnostics.",
             "comment" : "Les réponses peuvent être autodéclarées."
           },
-          "ac0.16" : {
+          "ac0.18" : {
             "@type" : "ARCHETYPE_TERM",
             "text" : "*(Synthesized) (en)",
-            "code" : "ac0.16",
+            "code" : "ac0.18",
             "description" : ""
           }
         },
@@ -5436,10 +5466,10 @@
             "text" : "Nombre del problema o diagnóstico",
             "description" : "Detalles sobre la cuestión, problema o diagnóstico o grupo de problemas o diagnósticos relevantes para el propósito de la detección."
           },
-          "ac0.16" : {
+          "ac0.18" : {
             "@type" : "ARCHETYPE_TERM",
             "text" : "*(Synthesized) (en)",
-            "code" : "ac0.16",
+            "code" : "ac0.18",
             "description" : ""
           }
         }
@@ -5516,6 +5546,16 @@
           "@type" : "VALUE_SET",
           "id" : "ac0.16",
           "members" : [ "at0031", "at0032", "at0033" ]
+        },
+        "ac0.17" : {
+          "@type" : "VALUE_SET",
+          "id" : "ac0.17",
+          "members" : [ "at0031", "at0032" ]
+        },
+        "ac0.18" : {
+          "@type" : "VALUE_SET",
+          "id" : "ac0.18",
+          "members" : [ "at0031", "at0032", "at0044" ]
         }
       }
     },
@@ -5803,7 +5843,7 @@
                               "terminologyId" : {
                                 "value" : "local"
                               },
-                              "constraint" : [ "ac0.15" ],
+                              "constraint" : [ "ac0.17" ],
                               "selectedTerminologies" : [ ]
                             } ]
                           } ],
@@ -5849,10 +5889,10 @@
             "description" : "Series of questions and associated answers used to screen for procedures that has been carried out in the past.",
             "comment" : "The answers may be self-reported."
           },
-          "ac0.15" : {
+          "ac0.17" : {
             "@type" : "ARCHETYPE_TERM",
             "text" : "(Synthesized)",
-            "code" : "ac0.15",
+            "code" : "ac0.17",
             "description" : ""
           }
         },
@@ -5877,10 +5917,10 @@
             "text" : "Merknad om tidligere kreftbehandling",
             "description" : "Fritekstbeskrivelse om prosedyrer som er tidligere utført og som er innenfor kartleggingsformålet."
           },
-          "ac0.15" : {
+          "ac0.17" : {
             "@type" : "ARCHETYPE_TERM",
             "text" : "*(Synthesized) (en)",
-            "code" : "ac0.15",
+            "code" : "ac0.17",
             "description" : ""
           }
         },
@@ -5892,10 +5932,10 @@
             "description" : "Eine Reihe von Fragen und zugehörigen Antworten, die zum Screening auf Prozeduren, die in der Vergangenheit durchgeführt wurden, verwendet werden.",
             "comment" : "Die Antworten können selbst berichtet werden."
           },
-          "ac0.15" : {
+          "ac0.17" : {
             "@type" : "ARCHETYPE_TERM",
             "text" : "*(Synthesized) (en)",
-            "code" : "ac0.15",
+            "code" : "ac0.17",
             "description" : ""
           }
         },
@@ -5907,10 +5947,10 @@
             "description" : "*Series of questions and associated answers used to screen for procedures that has been carried out in the past. (en)",
             "comment" : "*The answers may be self-reported. (en)"
           },
-          "ac0.15" : {
+          "ac0.17" : {
             "@type" : "ARCHETYPE_TERM",
             "text" : "*(Synthesized) (en)",
-            "code" : "ac0.15",
+            "code" : "ac0.17",
             "description" : ""
           }
         },
@@ -5922,10 +5962,10 @@
             "description" : "Série de questions et de réponses associées utilisées pour vérifier si des procédures ont été effectuées dans le passé.",
             "comment" : "Les réponses peuvent être autodéclarées."
           },
-          "ac0.15" : {
+          "ac0.17" : {
             "@type" : "ARCHETYPE_TERM",
             "text" : "*(Synthesized) (en)",
-            "code" : "ac0.15",
+            "code" : "ac0.17",
             "description" : ""
           }
         }
@@ -6002,6 +6042,16 @@
           "@type" : "VALUE_SET",
           "id" : "ac0.15",
           "members" : [ "at0031", "at0032", "at0038" ]
+        },
+        "ac0.16" : {
+          "@type" : "VALUE_SET",
+          "id" : "ac0.16",
+          "members" : [ "at0031", "at0032" ]
+        },
+        "ac0.17" : {
+          "@type" : "VALUE_SET",
+          "id" : "ac0.17",
+          "members" : [ "at0031", "at0032", "at0042" ]
         }
       }
     },
