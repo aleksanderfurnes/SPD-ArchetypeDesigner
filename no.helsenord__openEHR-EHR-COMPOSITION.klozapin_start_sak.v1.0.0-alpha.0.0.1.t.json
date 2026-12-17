@@ -14,9 +14,9 @@
     "references" : { },
     "conversionDetails" : { },
     "otherDetails" : {
-      "sem_ver" : "4.0.2",
+      "sem_ver" : "4.1.0",
       "build_uid" : "",
-      "MD5-CAM-1.0.1" : "036584631e3bb6cb280a5c148ee6d8ba",
+      "MD5-CAM-1.0.1" : "ca1dff2b7a552cd0e5d3c39e7b21cba9",
       "PARENT:MD5-CAM-1.0.1" : "E147FCC9FCB0787EFD9EF96233D57CEC"
     },
     "details" : {
@@ -304,7 +304,7 @@
         "at0000.1" : {
           "@type" : "ARCHETYPE_TERM",
           "code" : "at0000.1",
-          "text" : "NMIBC start sak",
+          "text" : "Klozapin start sak",
           "description" : "Interaction, contact or care event between a subject of care and healthcare provider(s)."
         }
       },
