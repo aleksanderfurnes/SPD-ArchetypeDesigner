@@ -4,7 +4,7 @@
   "description" : {
     "@type" : "RESOURCE_DESCRIPTION",
     "originalAuthor" : {
-      "date" : "2026-10-21"
+      "date" : "2026-12-17"
     },
     "otherContributors" : [ ],
     "lifecycleState" : {
@@ -14,16 +14,10 @@
     "references" : { },
     "conversionDetails" : { },
     "otherDetails" : {
-      "licence" : "",
-      "custodian_organisation" : "",
-      "original_namespace" : "",
-      "original_publisher" : "",
-      "custodian_namespace" : "",
-      "MD5-CAM-1.0.1" : "a430f472e8186fa9df2c74c394137295",
-      "PARENT:MD5-CAM-1.0.1" : "E147FCC9FCB0787EFD9EF96233D57CEC",
-      "sem_ver" : "4.0.1",
+      "sem_ver" : "4.0.2",
       "build_uid" : "",
-      "original_language" : "ISO_639-1::nb"
+      "MD5-CAM-1.0.1" : "036584631e3bb6cb280a5c148ee6d8ba",
+      "PARENT:MD5-CAM-1.0.1" : "E147FCC9FCB0787EFD9EF96233D57CEC"
     },
     "details" : {
       "nb" : {
@@ -1337,11 +1331,7 @@
       },
       "codeString" : "de"
     },
-    "author" : {
-      "name" : "Anneka Sargeant",
-      "organisation" : "Medizinische Informatik, UMG",
-      "email" : "anneka.sargeant@med.uni-goettingen.de"
-    },
+    "author" : { },
     "otherDetails" : { }
   }, {
     "@type" : "TRANSLATION_DETAILS",
@@ -1351,11 +1341,7 @@
       },
       "codeString" : "sv"
     },
-    "author" : {
-      "name" : "Kirsi Poikela, Per Nemirovski, Åsa Skagerhult, Manna Vosta",
-      "organisation" : "Tieto Sweden AB, B3 HealthTech, Region Östergötland, Karolinska University Hospital",
-      "email" : "ext.kirsi.poikela@tieto.com, per.nemirovski@b3.se, asa.skagerhult@regionostergotland.se, manna.vosta@regionstockholm.se"
-    },
+    "author" : { },
     "otherDetails" : { }
   }, {
     "@type" : "TRANSLATION_DETAILS",
@@ -1375,11 +1361,7 @@
       },
       "codeString" : "ko"
     },
-    "author" : {
-      "name" : "Seung-Jong Yu",
-      "organisation" : "NOUSCO Co.,Ltd.",
-      "email" : "seungjong.yu@gmail.com"
-    },
+    "author" : { },
     "accreditation" : "Certified Board of Family Medicine in South Korea",
     "otherDetails" : { }
   }, {
@@ -1390,11 +1372,7 @@
       },
       "codeString" : "pt-br"
     },
-    "author" : {
-      "name" : "Vladimir Pizzo",
-      "organisation" : "Hospital Sirio Libanes, Brazil",
-      "email" : "vladimir.pizzo@hsl.org.br"
-    },
+    "author" : { },
     "otherDetails" : { }
   }, {
     "@type" : "TRANSLATION_DETAILS",
@@ -1404,9 +1382,7 @@
       },
       "codeString" : "ar-sy"
     },
-    "author" : {
-      "name" : "Mona Saleh"
-    },
+    "author" : { },
     "otherDetails" : { }
   }, {
     "@type" : "TRANSLATION_DETAILS",
@@ -1416,11 +1392,7 @@
       },
       "codeString" : "it"
     },
-    "author" : {
-      "name" : "Paolo Anedda",
-      "organisation" : "Inpeco",
-      "email" : "paolo.anedda@inpeco.com"
-    },
+    "author" : { },
     "otherDetails" : { }
   }, {
     "@type" : "TRANSLATION_DETAILS",
@@ -1430,11 +1402,7 @@
       },
       "codeString" : "fr"
     },
-    "author" : {
-      "name" : "Vanessa Pereira",
-      "organisation" : "Better - Pathfinder",
-      "email" : "vanessapereira@protonmail.com"
-    },
+    "author" : { },
     "otherDetails" : { }
   }, {
     "@type" : "TRANSLATION_DETAILS",
@@ -1444,11 +1412,7 @@
       },
       "codeString" : "es"
     },
-    "author" : {
-      "name" : "Pablo Pazos, Clara Calleja Vega",
-      "organisation" : "CaboLabs, CatSalut. Servei Català de la Salut.",
-      "email" : "ccalleja@catsalut.cat"
-    },
+    "author" : { },
     "accreditation" : "Computer Engineer",
     "otherDetails" : { }
   }, {
@@ -1459,10 +1423,7 @@
       },
       "codeString" : "pt-pt"
     },
-    "author" : {
-      "name" : "Diana Ferreira",
-      "email" : "dianaferreira_16@hotmail.com"
-    },
+    "author" : { },
     "otherDetails" : { }
   }, {
     "@type" : "TRANSLATION_DETAILS",
@@ -1472,10 +1433,7 @@
       },
       "codeString" : "es-ar"
     },
-    "author" : {
-      "name" : "Edgardo Vazquez",
-      "organisation" : "VinculoMedico"
-    },
+    "author" : { },
     "accreditation" : "Medical Doctor",
     "otherDetails" : { }
   }, {
@@ -1486,11 +1444,7 @@
       },
       "codeString" : "nb"
     },
-    "author" : {
-      "name" : "Lars Bitsch-Larsen, Vebjørn Arntzen",
-      "organisation" : "Haukeland University Hospital of Bergen, Norway, Oslo University Hospital",
-      "email" : "lbla@helse-bergen.no, varntzen@ous-hf.no"
-    },
+    "author" : { },
     "accreditation" : "MD, DEAA, MBA, spec in anesthesia, spec in tropical medicine.",
     "otherDetails" : { }
   }, {
@@ -1501,11 +1455,7 @@
       },
       "codeString" : "nl"
     },
-    "author" : {
-      "name" : "Dennis Valk",
-      "organisation" : "Code24 BV",
-      "email" : "dennis.valk@code24.nl, dennis@code24.nl"
-    },
+    "author" : { },
     "accreditation" : "Code24 BV",
     "otherDetails" : { }
   }, {
@@ -1516,11 +1466,7 @@
       },
       "codeString" : "ca"
     },
-    "author" : {
-      "name" : "Laura Moral Lopez",
-      "organisation" : "Sistema de Salut de Catalunya",
-      "email" : "lauramoral@catsalut.cat"
-    },
+    "author" : { },
     "otherDetails" : { }
   } ]
 }
