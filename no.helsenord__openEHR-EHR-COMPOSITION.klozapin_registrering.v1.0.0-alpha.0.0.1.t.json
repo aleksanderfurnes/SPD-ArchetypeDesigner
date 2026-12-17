@@ -14,9 +14,9 @@
     "references" : { },
     "conversionDetails" : { },
     "otherDetails" : {
-      "sem_ver" : "6.0.0",
+      "sem_ver" : "7.0.0",
       "build_uid" : "",
-      "MD5-CAM-1.0.1" : "a90f161e50bebf7b6be9b6c6ecfe36d5",
+      "MD5-CAM-1.0.1" : "ef00102de15ec5d0ef42e0b8c65d77b3",
       "PARENT:MD5-CAM-1.0.1" : "E147FCC9FCB0787EFD9EF96233D57CEC"
     },
     "details" : {
@@ -295,7 +295,7 @@
         "at0000.1" : {
           "@type" : "ARCHETYPE_TERM",
           "code" : "at0000.1",
-          "text" : "Klozapin avslutt sak",
+          "text" : "Klozapin registrering",
           "description" : "Interaction, contact or care event between a subject of care and healthcare provider(s)."
         }
       },
@@ -383,7 +383,7 @@
         "at0000.1" : {
           "@type" : "ARCHETYPE_TERM",
           "code" : "at0000.1",
-          "text" : "Klozapin avslutt sak",
+          "text" : "Klozapin registrering",
           "description" : "Interaksjon, kontakt eller omsorgshendelse mellom et individ og helsepersonell."
         }
       },
@@ -626,6 +626,7 @@
         }, {
           "@type" : "C_COMPLEX_OBJECT",
           "rmTypeName" : "ISM_TRANSITION",
+          "occurrences" : "0..0",
           "nodeId" : "at0006.1",
           "attributes" : [ {
             "@type" : "C_ATTRIBUTE",
@@ -674,7 +675,6 @@
         }, {
           "@type" : "C_COMPLEX_OBJECT",
           "rmTypeName" : "ISM_TRANSITION",
-          "occurrences" : "0..0",
           "nodeId" : "at0003.1",
           "attributes" : [ {
             "@type" : "C_ATTRIBUTE",
@@ -772,6 +772,7 @@
         }, {
           "@type" : "C_COMPLEX_OBJECT",
           "rmTypeName" : "ISM_TRANSITION",
+          "occurrences" : "0..0",
           "nodeId" : "at0016.1",
           "attributes" : [ {
             "@type" : "C_ATTRIBUTE",
@@ -820,6 +821,7 @@
         }, {
           "@type" : "C_COMPLEX_OBJECT",
           "rmTypeName" : "ISM_TRANSITION",
+          "occurrences" : "0..0",
           "nodeId" : "at0005.1",
           "attributes" : [ {
             "@type" : "C_ATTRIBUTE",
@@ -969,7 +971,7 @@
             }, {
               "@type" : "C_COMPLEX_OBJECT",
               "rmTypeName" : "ELEMENT",
-              "occurrences" : "1..1",
+              "occurrences" : "0..0",
               "nodeId" : "at0020.1",
               "attributes" : [ ],
               "attributeTuples" : [ ]
