@@ -19,9 +19,9 @@
       "original_namespace" : "",
       "original_publisher" : "",
       "custodian_namespace" : "",
-      "sem_ver" : "1.0.0",
+      "sem_ver" : "2.0.0",
       "build_uid" : "",
-      "MD5-CAM-1.0.1" : "2eb4645bf99ee354c11421a283fbbb9e",
+      "MD5-CAM-1.0.1" : "f2aa07904bb202fa48a997f3cf69da13",
       "PARENT:MD5-CAM-1.0.1" : "1AE1CE5FEEA2C7BF49E562CF8F9521EA"
     },
     "details" : {
@@ -276,7 +276,40 @@
       "otherDetails" : {
         "PARENT:MD5-CAM-1.0.1" : "D0A6F73B89C70E2AE6F678AE0438D3F9"
       },
-      "details" : { }
+      "details" : {
+        "nb" : {
+          "@type" : "RESOURCE_DESCRIPTION_ITEM",
+          "language" : {
+            "terminologyId" : {
+              "value" : "ISO_639-1"
+            },
+            "codeString" : "nb"
+          },
+          "purpose" : "For å ordinere et standardisert klinisk forløp for en spesifikk tilstand eller behandling.",
+          "keywords" : [ "forløp", "behandlingsforløp", "behandlingslinje", "behandlingsplan", "protokoll", "pasientforløp", "pakkeforløp", "ordinering" ],
+          "use" : "Brukes for å ordinere et standardisert klinisk forløp for en spesifikk tilstand eller behandling. Fremdriften i det ordinerte forløpet kan registreres ved hjelp av den tilhørende arketypen ACTION.care_pathway (Styring av klinisk forløp).\r\n\r\nArketypen omfatter ordinering av standardiserte forløp for enhver type akutt, kronisk eller forebyggende behandling, på tvers av medisinske, kirurgiske, sykepleiefaglige og tverrfaglige fagområder. For eksempel:\r\n- kreftforløp, som instillasjonsbehandling etter kirurgi for blærekreft\r\n- perioperative forløp, som innsetting av total hofteprotese\r\n- forløp innen psykisk helse, som behandlingsforløp for anoreksi\r\n- vaksinasjonsprogrammer, som vaksinasjonsprogram for barn 0-5 år\r\n- protokoller for kroniske sykdommer, som diabetesbehandling\r\n- sykepleieforløp, som forebygging av trykksår eller sårbehandling\r\n\r\nBegrepene \"klinisk forløp\" og \"behandlingsplan\" brukes her med følgende betydning:\r\n- klinisk forløp: Et klinisk forløp (noen ganger kalt behandlingsforløp) er en standardisert kunnskapsressurs som beskriver en omsorgsprosess for en spesifikk tilstand eller behandling, vanligvis med en forhåndsdefinert start og slutt. Et klinisk forløp kan bygge på kliniske retningslinjer, og anbefalte intervensjoner eller andre aktiviteter kan konkretiseres i en behandlingsplan. Et klinisk forløp tilsvarer ContSys' (ISO 13940) begrep 'clinical pathway'.\r\n- behandlingsplan: En behandlingsplan eller pleieplan er tilpasset en spesifikk person, ofte basert på ett eller flere kliniske forløp, er vanligvis dynamisk og oppdateres etter hvert som personens tilstand endres. Planer utvikles ofte i samarbeid mellom personen og helseteamet og er orientert rundt spesifikke mål, intervensjoner og evalueringer.\r\n\r\nFor flerfasede forløp der et overordnet forløp inneholder distinkte forhåndsdefinerte faser, kan arketypen brukes til å ordinere det overordnede forløpet, for eksempel en hel onkologisk protokoll. I tillegg kan separate instanser av arketypen brukes til å ordinere hver enkelt fase, for eksempel neoadjuvant behandling, kirurgi og adjuvant behandling.",
+          "misuse" : "Brukes ikke for å registrere informasjon om gjennomføringen av det kliniske forløpet. Bruk arketypen ACTION.care_pathway (Styring av klinisk forløp) til dette formålet.\r\n\r\nBrukes ikke for å registrere ordinering av spesifikke aktiviteter som anbefales i et klinisk forløp. Bruk separate og spesifikke instanser av INSTRUCTION.service_request (Helsetjenesteforespørsel) eller lignende arketyper til dette formålet. Eksempler på spesifikke aktiviteter kan omfatte tverrfaglige teammøter, diagnostiske undersøkelser, konsultasjoner eller målinger.\r\n\r\nBrukes ikke for å registrere informasjon om behandlingsmål. Bruk EVALUATION.goal (Behandlingsmål) eller andre passende arketyper til dette formålet.",
+          "copyright" : "© openEHR Norway",
+          "originalResourceUri" : { },
+          "otherDetails" : { }
+        },
+        "en" : {
+          "@type" : "RESOURCE_DESCRIPTION_ITEM",
+          "language" : {
+            "terminologyId" : {
+              "value" : "ISO_639-1"
+            },
+            "codeString" : "en"
+          },
+          "purpose" : "To order a standardised care pathway for a specific condition or treatment.",
+          "keywords" : [ "pathway", "care pathway", "clinical pathway", "treatment pathway", "patient pathway", "standardised patient pathway", "care plan", "protocol", "order" ],
+          "use" : "Use to order a standardised care pathway for a specific condition or treatment. The progress of the ordered pathway can be recorded using the corresponding ACTION.care_pathway archetype.\r\n\r\nThe scope of this archetype includes, but is not limited to orders for standardised pathways for any type of acute, chronic or preventive management, across medical, surgical, nursing and multidisciplinary domains. For example:\r\n- Cancer care pathways, for example post-surgical instillation treatment for bladder cancer\r\n- Perioperative pathways, for example total hip replacement\r\n- Mental health pathways, for example anorexia treatment pathway\r\n- Vaccination schedules, for example 0-5 childhood vaccination schedule\r\n- Chronic disease protocols, for example diabetes management\r\n- Nursing care pathways, for example pressure ulcer prevention or wound care pathway\r\n\r\nIn this archetype, the terms \"care pathway\" and \"care plan\" are used to mean the following:\r\n- Care pathway: A care pathway (sometimes referred to as a clinical pathway) is a standardised knowledge resource describing a care process for a specific condition or treatment, commonly with a predetermined start and end. A care pathway may be informed by clinical guidelines, and the interventions or other activities recommended may be operationalised as a care plan. A care pathway is equivalent to a ContSys (ISO 13940) clinical pathway.\r\n- Care plan: A care plan or treatment plan is tailored to a specific individual, often based on one or more care pathways, is usually dynamic and updated as the individual's condition changes. Plans are often developed collaboratively between the individual and their healthcare team, and oriented around specific goals, interventions and evaluations.\r\n\r\nFor multi-phase pathways, where a single overarching pathway contains distinct predefined phases, this archetype may be used to order the overall pathway, for example an entire oncology protocol. In addition, separate instances of this archetype may also be used to order each phase, for example neoadjuvant therapy, surgery, and adjuvant therapy.",
+          "misuse" : "Not to be used to record information about the execution of the care pathway. Use the ACTION.care_pathway archetype for this purpose.\r\n\r\nNot to be used to record orders for specific activities recommended by a care pathway. Use separate and specific instances of INSTRUCTION.service_request or similar archetypes for this purpose. Examples of specific activities include, but are not limited to: multi-disciplinary team meetings, diagnostic tests, consultations, or measurements.\r\n\r\nNot to be used to record information about treatment goals. Use EVALUATION.goal or other appropriate archetypes for this purpose.",
+          "copyright" : "© openEHR Norway",
+          "originalResourceUri" : { },
+          "otherDetails" : { }
+        }
+      }
     },
     "parentArchetypeId" : "openEHR-EHR-INSTRUCTION.care_pathway_order.v1",
     "differential" : true,
@@ -321,6 +354,15 @@
                     } ]
                   } ],
                   "attributeTuples" : [ ]
+                }, {
+                  "@type" : "C_ARCHETYPE_ROOT",
+                  "rmTypeName" : "CLUSTER",
+                  "occurrences" : "0..1",
+                  "nodeId" : "at0006.1",
+                  "attributes" : [ ],
+                  "attributeTuples" : [ ],
+                  "archetypeRef" : "openEHR-EHR-CLUSTER.ovl-medication-001.v2",
+                  "referenceType" : "archetypeOverlay"
                 } ]
               } ],
               "attributeTuples" : [ ]
@@ -390,7 +432,40 @@
       "otherDetails" : {
         "PARENT:MD5-CAM-1.0.1" : "D0A6F73B89C70E2AE6F678AE0438D3F9"
       },
-      "details" : { }
+      "details" : {
+        "nb" : {
+          "@type" : "RESOURCE_DESCRIPTION_ITEM",
+          "language" : {
+            "terminologyId" : {
+              "value" : "ISO_639-1"
+            },
+            "codeString" : "nb"
+          },
+          "purpose" : "For å ordinere et standardisert klinisk forløp for en spesifikk tilstand eller behandling.",
+          "keywords" : [ "forløp", "behandlingsforløp", "behandlingslinje", "behandlingsplan", "protokoll", "pasientforløp", "pakkeforløp", "ordinering" ],
+          "use" : "Brukes for å ordinere et standardisert klinisk forløp for en spesifikk tilstand eller behandling. Fremdriften i det ordinerte forløpet kan registreres ved hjelp av den tilhørende arketypen ACTION.care_pathway (Styring av klinisk forløp).\r\n\r\nArketypen omfatter ordinering av standardiserte forløp for enhver type akutt, kronisk eller forebyggende behandling, på tvers av medisinske, kirurgiske, sykepleiefaglige og tverrfaglige fagområder. For eksempel:\r\n- kreftforløp, som instillasjonsbehandling etter kirurgi for blærekreft\r\n- perioperative forløp, som innsetting av total hofteprotese\r\n- forløp innen psykisk helse, som behandlingsforløp for anoreksi\r\n- vaksinasjonsprogrammer, som vaksinasjonsprogram for barn 0-5 år\r\n- protokoller for kroniske sykdommer, som diabetesbehandling\r\n- sykepleieforløp, som forebygging av trykksår eller sårbehandling\r\n\r\nBegrepene \"klinisk forløp\" og \"behandlingsplan\" brukes her med følgende betydning:\r\n- klinisk forløp: Et klinisk forløp (noen ganger kalt behandlingsforløp) er en standardisert kunnskapsressurs som beskriver en omsorgsprosess for en spesifikk tilstand eller behandling, vanligvis med en forhåndsdefinert start og slutt. Et klinisk forløp kan bygge på kliniske retningslinjer, og anbefalte intervensjoner eller andre aktiviteter kan konkretiseres i en behandlingsplan. Et klinisk forløp tilsvarer ContSys' (ISO 13940) begrep 'clinical pathway'.\r\n- behandlingsplan: En behandlingsplan eller pleieplan er tilpasset en spesifikk person, ofte basert på ett eller flere kliniske forløp, er vanligvis dynamisk og oppdateres etter hvert som personens tilstand endres. Planer utvikles ofte i samarbeid mellom personen og helseteamet og er orientert rundt spesifikke mål, intervensjoner og evalueringer.\r\n\r\nFor flerfasede forløp der et overordnet forløp inneholder distinkte forhåndsdefinerte faser, kan arketypen brukes til å ordinere det overordnede forløpet, for eksempel en hel onkologisk protokoll. I tillegg kan separate instanser av arketypen brukes til å ordinere hver enkelt fase, for eksempel neoadjuvant behandling, kirurgi og adjuvant behandling.",
+          "misuse" : "Brukes ikke for å registrere informasjon om gjennomføringen av det kliniske forløpet. Bruk arketypen ACTION.care_pathway (Styring av klinisk forløp) til dette formålet.\r\n\r\nBrukes ikke for å registrere ordinering av spesifikke aktiviteter som anbefales i et klinisk forløp. Bruk separate og spesifikke instanser av INSTRUCTION.service_request (Helsetjenesteforespørsel) eller lignende arketyper til dette formålet. Eksempler på spesifikke aktiviteter kan omfatte tverrfaglige teammøter, diagnostiske undersøkelser, konsultasjoner eller målinger.\r\n\r\nBrukes ikke for å registrere informasjon om behandlingsmål. Bruk EVALUATION.goal (Behandlingsmål) eller andre passende arketyper til dette formålet.",
+          "copyright" : "© openEHR Norway",
+          "originalResourceUri" : { },
+          "otherDetails" : { }
+        },
+        "en" : {
+          "@type" : "RESOURCE_DESCRIPTION_ITEM",
+          "language" : {
+            "terminologyId" : {
+              "value" : "ISO_639-1"
+            },
+            "codeString" : "en"
+          },
+          "purpose" : "To order a standardised care pathway for a specific condition or treatment.",
+          "keywords" : [ "pathway", "care pathway", "clinical pathway", "treatment pathway", "patient pathway", "standardised patient pathway", "care plan", "protocol", "order" ],
+          "use" : "Use to order a standardised care pathway for a specific condition or treatment. The progress of the ordered pathway can be recorded using the corresponding ACTION.care_pathway archetype.\r\n\r\nThe scope of this archetype includes, but is not limited to orders for standardised pathways for any type of acute, chronic or preventive management, across medical, surgical, nursing and multidisciplinary domains. For example:\r\n- Cancer care pathways, for example post-surgical instillation treatment for bladder cancer\r\n- Perioperative pathways, for example total hip replacement\r\n- Mental health pathways, for example anorexia treatment pathway\r\n- Vaccination schedules, for example 0-5 childhood vaccination schedule\r\n- Chronic disease protocols, for example diabetes management\r\n- Nursing care pathways, for example pressure ulcer prevention or wound care pathway\r\n\r\nIn this archetype, the terms \"care pathway\" and \"care plan\" are used to mean the following:\r\n- Care pathway: A care pathway (sometimes referred to as a clinical pathway) is a standardised knowledge resource describing a care process for a specific condition or treatment, commonly with a predetermined start and end. A care pathway may be informed by clinical guidelines, and the interventions or other activities recommended may be operationalised as a care plan. A care pathway is equivalent to a ContSys (ISO 13940) clinical pathway.\r\n- Care plan: A care plan or treatment plan is tailored to a specific individual, often based on one or more care pathways, is usually dynamic and updated as the individual's condition changes. Plans are often developed collaboratively between the individual and their healthcare team, and oriented around specific goals, interventions and evaluations.\r\n\r\nFor multi-phase pathways, where a single overarching pathway contains distinct predefined phases, this archetype may be used to order the overall pathway, for example an entire oncology protocol. In addition, separate instances of this archetype may also be used to order each phase, for example neoadjuvant therapy, surgery, and adjuvant therapy.",
+          "misuse" : "Not to be used to record information about the execution of the care pathway. Use the ACTION.care_pathway archetype for this purpose.\r\n\r\nNot to be used to record orders for specific activities recommended by a care pathway. Use separate and specific instances of INSTRUCTION.service_request or similar archetypes for this purpose. Examples of specific activities include, but are not limited to: multi-disciplinary team meetings, diagnostic tests, consultations, or measurements.\r\n\r\nNot to be used to record information about treatment goals. Use EVALUATION.goal or other appropriate archetypes for this purpose.",
+          "copyright" : "© openEHR Norway",
+          "originalResourceUri" : { },
+          "otherDetails" : { }
+        }
+      }
     },
     "parentArchetypeId" : "openEHR-EHR-INSTRUCTION.care_pathway_order.v1",
     "differential" : true,
@@ -470,7 +545,40 @@
       "otherDetails" : {
         "PARENT:MD5-CAM-1.0.1" : "8E71956EDD855460A3E766C167C5A4EC"
       },
-      "details" : { }
+      "details" : {
+        "nb" : {
+          "@type" : "RESOURCE_DESCRIPTION_ITEM",
+          "language" : {
+            "terminologyId" : {
+              "value" : "ISO_639-1"
+            },
+            "codeString" : "nb"
+          },
+          "purpose" : "For å registrere informasjon om igangsetting og overordnet styring av et standardisert klinisk forløp for en spesifikk tilstand eller behandling.",
+          "keywords" : [ "forløp", "behandlingsforløp", "behandlingslinje", "behandlingsplan", "protokoll", "pasientforløp", "pakkeforløp" ],
+          "use" : "Brukes for å registrere informasjon om igangsetting og overordnet styring av et standardisert klinisk forløp for en spesifikk tilstand eller behandling. Dette gjøres ved å registrere relevante data om enkelthendelser i styringen av forløpet, der hver hendelse er representert ved ett prosesstrinn i denne arketypen.\r\n\r\nArketypen omfatter igangsetting og overordnet styring av standardiserte forløp for enhver type akutt, kronisk eller forebyggende behandling, på tvers av medisinske, kirurgiske, sykepleiefaglige og tverrfaglige områder. For eksempel:\r\n- kreftforløp, som instillasjonsbehandling etter kirurgi for blærekreft\r\n- perioperative forløp, som innsetting av total hofteprotese\r\n- forløp innen psykisk helse, som behandlingsforløp for anoreksi\r\n- vaksinasjonsprogrammer, som vaksinasjonsprogram for barn 0-5 år\r\n- protokoller for kroniske sykdommer, som diabetesbehandling\r\n- sykepleieforløp, som forebygging av trykksår eller sårbehandling\r\n\r\nBegrepene \"klinisk forløp\" og \"behandlingsplan\" brukes her med følgende betydning:\r\n- klinisk forløp: Et klinisk forløp (noen ganger kalt behandlingsforløp) er en standardisert kunnskapsressurs som beskriver en omsorgsprosess for en spesifikk tilstand eller behandling, vanligvis med en forhåndsdefinert start og slutt. Et klinisk forløp kan bygge på kliniske retningslinjer, og anbefalte intervensjoner eller andre aktiviteter kan konkretiseres i en behandlingsplan. Et klinisk forløp tilsvarer ContSys' (ISO 13940) begrep 'clinical pathway'.\r\n- behandlingsplan: En behandlingsplan eller pleieplan er tilpasset en spesifikk person, ofte basert på ett eller flere kliniske forløp, er vanligvis dynamisk og oppdateres etter hvert som personens tilstand endres. Planer utvikles ofte i samarbeid mellom personen og helseteamet og er orientert rundt spesifikke mål, intervensjoner og evalueringer.\r\n\r\nFor flerfasede forløp der et overordnet forløp inneholder distinkte forhåndsdefinerte faser, kan arketypen brukes til å registrere det overordnede forløpet, for eksempel en hel onkologisk protokoll. I tillegg kan separate instanser av arketypen brukes til å spore livssyklusstatusen til hver enkelt fase, for eksempel neoadjuvant behandling, kirurgi og adjuvant behandling.",
+          "misuse" : "Brukes ikke for å registrere ordinering av kliniske forløp. Bruk arketypen INSTRUCTION.care_pathway_order (Ordinering av klinisk forløp) til dette formålet.\r\n\r\nBrukes ikke for å registrere informasjon om spesifikke aktiviteter som anbefales i et klinisk forløp. Bruk separate og spesifikke instanser av ACTION.service (Helsetjenesteaktivitet) eller lignende arketyper til dette formålet. Eksempler på spesifikke aktiviteter kan omfatte tverrfaglige teammøter, diagnostiske undersøkelser, konsultasjoner eller målinger.\r\n\r\nBrukes ikke for å registrere observasjonelle beskrivelser av et individs pasientforløp, for eksempel oppsummeringer av hva som skjedde i løpet av et behandlingsforløp. Bruk andre passende arketyper til dette formålet.",
+          "copyright" : "© openEHR Norway",
+          "originalResourceUri" : { },
+          "otherDetails" : { }
+        },
+        "en" : {
+          "@type" : "RESOURCE_DESCRIPTION_ITEM",
+          "language" : {
+            "terminologyId" : {
+              "value" : "ISO_639-1"
+            },
+            "codeString" : "en"
+          },
+          "purpose" : "To record information about the initiation and overall management of a standardised care pathway for a specific condition or treatment.",
+          "keywords" : [ "pathway", "care pathway", "clinical pathway", "treatment pathway", "patient pathway", "standardised patient pathway", "care plan", "protocol" ],
+          "use" : "Use to record information about the initiation and overall management of a standardised care pathway for a specific condition or treatment. This is achieved by recording relevant data about individual events in the management of the pathway, with each event represented by a single careflow step in this archetype.\r\n\r\nThe scope of this archetype includes, but is not limited to the initiation and overall management of standardised pathways for any type of acute, chronic or preventive management, across medical, surgical, nursing and multidisciplinary domains. For example:\r\n- Cancer care pathways, for example post-surgical instillation treatment for bladder cancer\r\n- Perioperative pathways, for example total hip replacement\r\n- Mental health pathways, for example anorexia treatment pathway\r\n- Vaccination schedules, for example 0-5 childhood vaccination schedule\r\n- Chronic disease protocols, for example diabetes management\r\n- Nursing care pathways, for example pressure ulcer prevention or wound care pathway\r\n\r\nIn this archetype, the terms \"care pathway\" and \"care plan\" are used to mean the following:\r\n- Care pathway: A care pathway (sometimes referred to as a clinical pathway) is a standardised knowledge resource describing a care process for a specific condition or treatment, commonly with a predetermined start and end. A care pathway may be informed by clinical guidelines, and the interventions or other activities recommended may be operationalised as a care plan. A care pathway is equivalent to a ContSys (ISO 13940) clinical pathway.\r\n- Care plan: A care plan or treatment plan is tailored to a specific individual, often based on one or more care pathways, is usually dynamic and updated as the individual's condition changes. Plans are often developed collaboratively between the individual and their healthcare team, and oriented around specific goals, interventions and evaluations.\r\n\r\nFor multi-phase pathways, where a single overarching pathway contains distinct predefined phases, this archetype may be used to record the overall pathway, for example an entire oncology protocol. In addition, separate instances of this archetype may also be used to track the lifecycle status of each phase, for example neoadjuvant therapy, surgery, and adjuvant therapy.",
+          "misuse" : "Not to be used to record the ordering of the care pathway. Use the INSTRUCTION.care_pathway_order archetype for this purpose.\r\n\r\nNot to be used to record information about specific activities recommended by a care pathway. Use separate and specific instances of ACTION.service or similar archetypes for this purpose. Examples of specific activities include, but are not limited to: multi-disciplinary team meetings, diagnostic tests, consultations, or measurements.\r\n\r\nNot to be used to record observational descriptions of a patient's trajectory or journey, for example summaries of what happened during a course of care. Use other appropriate archetypes for this purpose.",
+          "copyright" : "© openEHR Norway",
+          "originalResourceUri" : { },
+          "otherDetails" : { }
+        }
+      }
     },
     "parentArchetypeId" : "openEHR-EHR-ACTION.care_pathway.v1",
     "differential" : true,
@@ -521,6 +629,180 @@
         "organisation" : "Helse Vest IKT",
         "email" : "silje.ljosland.bakke@helse-vest-ikt.no"
       },
+      "otherDetails" : { }
+    } ]
+  }, {
+    "@type" : "TEMPLATE_OVERLAY",
+    "uid" : "7debf336-0da6-42c4-894e-2adf46257643",
+    "description" : {
+      "@type" : "RESOURCE_DESCRIPTION",
+      "originalAuthor" : { },
+      "otherContributors" : [ ],
+      "ipAcknowledgements" : { },
+      "references" : { },
+      "conversionDetails" : { },
+      "otherDetails" : {
+        "PARENT:MD5-CAM-1.0.1" : "68495D1687B3B49FBAE247C3824CFDA6"
+      },
+      "details" : { }
+    },
+    "parentArchetypeId" : "openEHR-EHR-CLUSTER.medication.v2",
+    "differential" : true,
+    "archetypeId" : {
+      "@type" : "ARCHETYPE_HRID",
+      "value" : "openEHR-EHR-CLUSTER.ovl-medication-001.v2"
+    },
+    "definition" : {
+      "@type" : "C_COMPLEX_OBJECT",
+      "rmTypeName" : "CLUSTER",
+      "nodeId" : "at0000.1",
+      "attributes" : [ {
+        "@type" : "C_ATTRIBUTE",
+        "rmAttributeName" : "items",
+        "children" : [ {
+          "@type" : "C_COMPLEX_OBJECT",
+          "rmTypeName" : "ELEMENT",
+          "nodeId" : "at0132.1",
+          "attributes" : [ {
+            "@type" : "C_ATTRIBUTE",
+            "rmAttributeName" : "value",
+            "children" : [ {
+              "@type" : "C_COMPLEX_OBJECT",
+              "rmTypeName" : "DV_CODED_TEXT",
+              "occurrences" : "1..1",
+              "attributes" : [ {
+                "@type" : "C_ATTRIBUTE",
+                "rmAttributeName" : "defining_code",
+                "children" : [ {
+                  "@type" : "C_TERMINOLOGY_CODE",
+                  "rmTypeName" : "TERMINOLOGY_CODE",
+                  "occurrences" : "0..1",
+                  "terminologyId" : {
+                    "value" : "local_terms"
+                  },
+                  "constraint" : [ ],
+                  "selectedTerminologies" : [ "local_terms" ],
+                  "includedExternalTerminologyCodes" : [ {
+                    "terminologyId" : "local_terms",
+                    "code" : "1",
+                    "value" : "test"
+                  }, {
+                    "terminologyId" : "local_terms",
+                    "code" : "2",
+                    "value" : "test2"
+                  }, {
+                    "terminologyId" : "local_terms",
+                    "code" : "3",
+                    "value" : "test3"
+                  } ]
+                } ]
+              } ],
+              "attributeTuples" : [ ]
+            } ]
+          } ],
+          "attributeTuples" : [ ]
+        } ]
+      } ],
+      "attributeTuples" : [ ]
+    },
+    "terminology" : {
+      "@type" : "ARCHETYPE_TERMINOLOGY",
+      "conceptCode" : "at0000",
+      "termDefinitions" : {
+        "en" : { },
+        "nb" : { },
+        "pt" : { },
+        "de" : { },
+        "nl" : { },
+        "sv" : { }
+      },
+      "termBindings" : { },
+      "terminologyExtracts" : { },
+      "valueSets" : { }
+    },
+    "adlVersion" : "1.4",
+    "buildUid" : "279c91b0-b174-4913-9d55-37d6d64e9cce",
+    "rmName" : "openehr",
+    "rmRelease" : "1.1.0",
+    "generated" : true,
+    "otherMetaData" : { },
+    "originalLanguage" : {
+      "terminologyId" : {
+        "value" : "ISO_639-1"
+      },
+      "codeString" : "en"
+    },
+    "translations" : [ {
+      "@type" : "TRANSLATION_DETAILS",
+      "language" : {
+        "terminologyId" : {
+          "value" : "ISO_639-1"
+        },
+        "codeString" : "de"
+      },
+      "author" : {
+        "name" : "Ramona Wellmann, Natalia Strauch",
+        "organisation" : "Medizinische Hochschule Hannover",
+        "email" : "wellmann.ramona@mh-hannover.de, Strauch.Natalia@mh-hannover.de"
+      },
+      "otherDetails" : { }
+    }, {
+      "@type" : "TRANSLATION_DETAILS",
+      "language" : {
+        "terminologyId" : {
+          "value" : "ISO_639-1"
+        },
+        "codeString" : "sv"
+      },
+      "author" : {
+        "name" : "Sofia Janstad",
+        "organisation" : "SLL",
+        "email" : "sofia.lang-janstad@sll.se"
+      },
+      "otherDetails" : { }
+    }, {
+      "@type" : "TRANSLATION_DETAILS",
+      "language" : {
+        "terminologyId" : {
+          "value" : "ISO_639-1"
+        },
+        "codeString" : "nb"
+      },
+      "author" : {
+        "name" : "Silje Ljosland Bakke",
+        "organisation" : "Nasjonal IKT HF, Helse Vest IKT AS",
+        "email" : "silje.ljosland.bakke@helse-vest-ikt.no"
+      },
+      "otherDetails" : { }
+    }, {
+      "@type" : "TRANSLATION_DETAILS",
+      "language" : {
+        "terminologyId" : {
+          "value" : "ISO_639-1"
+        },
+        "codeString" : "pt"
+      },
+      "author" : {
+        "name" : "Beatriz de Faria Leao",
+        "organisation" : "Bleao Informática em Saúde",
+        "email" : "bfleao@terra.com.br"
+      },
+      "accreditation" : "MD, PhD",
+      "otherDetails" : { }
+    }, {
+      "@type" : "TRANSLATION_DETAILS",
+      "language" : {
+        "terminologyId" : {
+          "value" : "ISO_639-1"
+        },
+        "codeString" : "nl"
+      },
+      "author" : {
+        "name" : "Joost Holslag",
+        "organisation" : "Nedap",
+        "email" : "joost.holslag@nedap.com"
+      },
+      "accreditation" : "MD",
       "otherDetails" : { }
     } ]
   } ],
