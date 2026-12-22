@@ -24,7 +24,7 @@ description
 		["original_publisher"] = <"openEHR Foundation">
 		["custodian_namespace"] = <"org.openehr">
 		["build_uid"] = <"6f4ef1c5-16fc-388d-902b-9bed1249875f">
-		["MD5-CAM-1.0.1"] = <"56bb681818a80d49bf1868042a239ddc">
+		["MD5-CAM-1.0.1"] = <"6ff824b699eac054e030310957d1f176">
 	>
 
 definition
@@ -71,9 +71,9 @@ definition
 											DV_CODED_TEXT matches {*}
 										}
 									}
-									ELEMENT[at0014] occurrences matches {0..1} matches {    -- Fritekst
+									ELEMENT[at0017] occurrences matches {0..1} matches {    -- Friteskst
 										value matches {
-											DV_CODED_TEXT matches {*}
+											DV_TEXT matches {*}
 										}
 									}
 								}
@@ -125,16 +125,16 @@ ontology
 					text = <"Lokalisering">
 					description = <"">
 				>
-				["at0014"] = <
-					text = <"Fritekst">
-					description = <"">
-				>
 				["at0015"] = <
 					text = <"Kur">
 					description = <"">
 				>
 				["at0016"] = <
 					text = <"Behandlingsområdet">
+					description = <"">
+				>
+				["at0017"] = <
+					text = <"Friteskst">
 					description = <"">
 				>
 			>
