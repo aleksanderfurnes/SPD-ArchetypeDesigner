@@ -24,7 +24,7 @@ description
 		["original_publisher"] = <"openEHR Foundation">
 		["custodian_namespace"] = <"org.openehr">
 		["build_uid"] = <"6f4ef1c5-16fc-388d-902b-9bed1249875f">
-		["MD5-CAM-1.0.1"] = <"9858cb2b63760cf4877ca3d836773b00">
+		["MD5-CAM-1.0.1"] = <"56bb681818a80d49bf1868042a239ddc">
 	>
 
 definition
@@ -34,9 +34,9 @@ definition
 				description matches {
 					ITEM_TREE[at0002] matches {    -- Tree
 						items cardinality matches {0..*; unordered} matches {
-							ELEMENT[at0003] occurrences matches {0..1} matches {    -- Behandlingsområdet
+							ELEMENT[at0016] occurrences matches {0..1} matches {    -- Behandlingsområdet
 								value matches {
-									DV_CODED_TEXT matches {*}
+									DV_BOOLEAN matches {*}
 								}
 							}
 							ELEMENT[at0006] occurrences matches {0..1} matches {    -- Kurnavn
@@ -101,10 +101,6 @@ ontology
 					text = <"Tree">
 					description = <"@ internal @">
 				>
-				["at0003"] = <
-					text = <"Behandlingsområdet">
-					description = <"">
-				>
 				["at0006"] = <
 					text = <"Kurnavn">
 					description = <"">
@@ -135,6 +131,10 @@ ontology
 				>
 				["at0015"] = <
 					text = <"Kur">
+					description = <"">
+				>
+				["at0016"] = <
+					text = <"Behandlingsområdet">
 					description = <"">
 				>
 			>
