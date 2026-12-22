@@ -19,10 +19,10 @@
       "original_namespace" : "",
       "original_publisher" : "",
       "custodian_namespace" : "",
-      "sem_ver" : "0.1.0",
+      "sem_ver" : "1.0.0",
       "build_uid" : "",
       "PARENT:MD5-CAM-1.0.1" : "1AE1CE5FEEA2C7BF49E562CF8F9521EA",
-      "MD5-CAM-1.0.1" : "7c2758a4a6601675b7c11a35161bf826"
+      "MD5-CAM-1.0.1" : "a9874a1a8ae0c190aee755ca710f57a4"
     },
     "details" : {
       "de" : {
@@ -299,6 +299,12 @@
                 "children" : [ {
                   "@type" : "C_COMPLEX_OBJECT",
                   "rmTypeName" : "ELEMENT",
+                  "nodeId" : "at0016.1",
+                  "attributes" : [ ],
+                  "attributeTuples" : [ ]
+                }, {
+                  "@type" : "C_COMPLEX_OBJECT",
+                  "rmTypeName" : "ELEMENT",
                   "nodeId" : "at0006.1",
                   "attributes" : [ {
                     "@type" : "C_ATTRIBUTE",
@@ -348,6 +354,7 @@
                         "children" : [ {
                           "@type" : "C_TERMINOLOGY_CODE",
                           "rmTypeName" : "TERMINOLOGY_CODE",
+                          "occurrences" : "0..1",
                           "terminologyId" : {
                             "value" : "local_terms_2"
                           },
@@ -446,6 +453,12 @@
             "code" : "at0003",
             "text" : "Behandlingsområdet",
             "description" : ""
+          },
+          "at0016.1" : {
+            "@type" : "ARCHETYPE_TERM",
+            "code" : "at0016.1",
+            "text" : "CNS",
+            "description" : ""
           }
         }
       },
@@ -509,6 +522,12 @@
                 "@type" : "C_ATTRIBUTE",
                 "rmAttributeName" : "items",
                 "children" : [ {
+                  "@type" : "C_COMPLEX_OBJECT",
+                  "rmTypeName" : "ELEMENT",
+                  "nodeId" : "at0016.1",
+                  "attributes" : [ ],
+                  "attributeTuples" : [ ]
+                }, {
                   "@type" : "C_COMPLEX_OBJECT",
                   "rmTypeName" : "ELEMENT",
                   "nodeId" : "at0006.1",
@@ -665,6 +684,12 @@
             "code" : "at0000.1",
             "text" : "Care_pathway_planning_order_hn (2)",
             "description" : "Care_pathway_planning_order_hn"
+          },
+          "at0016.1" : {
+            "@type" : "ARCHETYPE_TERM",
+            "code" : "at0016.1",
+            "text" : "Bryst",
+            "description" : ""
           }
         }
       },
